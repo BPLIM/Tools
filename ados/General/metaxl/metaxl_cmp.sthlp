@@ -68,7 +68,7 @@ labeled as an inconsistency. It searches for inconsistencies in variables, chara
 {pstd}
 Compare metadata from files {it:meta_auto1.xlsx} and {it:meta_auto2.xlsx}. Save the report in {it:comp.xlsx}
 
-{p 8 16}{inp:. metaxl cmp, new(meta_auto1) old(meta_auto2) export(comp)}{p_end}
+{p 8 16}{inp:. metaxl cmp, f1(meta_auto1) f2(meta_auto2) export(comp)}{p_end}
 
 
 {title:Remarks}
